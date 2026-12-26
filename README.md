@@ -49,7 +49,7 @@ pip install -r requirements.txt
 ```
 
 1. Download the dataset from Kaggle and point `DATA_DIR` to its `chest_xray` folder.
-2. Open the notebook (or `pneumonia_resnet18.py`) and run the cells top to bottom.
+2. Open the notebook and run the cells top to bottom.
 3. Training takes roughly 10–20 minutes on a T4 GPU.
 
 ## Limitations
